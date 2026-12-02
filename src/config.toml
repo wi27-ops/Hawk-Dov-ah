@@ -1,0 +1,12 @@
+# Dark plum base so every Streamlit widget (selectboxes, tables, popups...) matches the pink theme.
+# Must live at <project root>/.streamlit/config.toml and Streamlit must be launched from the project root.
+[theme]
+base = "dark"
+primaryColor = "#ff6fb5"
+backgroundColor = "#1a0e19"
+secondaryBackgroundColor = "#2a1527"
+textColor = "#ffd6ec"
+font = "monospace"
+
+[browser]
+gatherUsageStats = false

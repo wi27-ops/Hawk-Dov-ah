@@ -1,0 +1,16 @@
+requests
+beautifulsoup4
+lxml
+pdfplumber
+langdetect
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+yfinance
+# only needed for `python 04_scoring.py --models`
+transformers
+torch
+sentencepiece
+sacremoses
